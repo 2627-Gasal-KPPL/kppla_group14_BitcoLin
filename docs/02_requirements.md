@@ -1,4 +1,4 @@
-# Requirements : TodoCLI
+# Requirements : Habitly
 
 ## What the App Must Do 
 | **ID**  | **Requirements**  |
