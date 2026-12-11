@@ -1,6 +1,6 @@
 # Use Cases: Habitly
 
-![Use Case Diagram](use_case_diagram.png)
+![Use Case Diagram](use_case_diagram.jpg)
 
 ## UC1: Menambahkan _Habit_ (Add Habit)
 - **Pengguna (Actor):** User
