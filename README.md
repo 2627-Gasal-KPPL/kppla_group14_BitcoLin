@@ -2,7 +2,7 @@ _**kppla_group14_BitcoLin**_
 
 # **Habitly**
 
-Aplikasi CLI (terminal) untuk mencatat kebiasaan harian dan memantau progres penyelesaiannya hari ini.
+Aplikasi CLI sederhana untuk mencatat dan mengelola kebiasaan harian (_habit_), juga memantau progres penyelesaiannya setiap hari.
 
 ## Anggota
 
