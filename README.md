@@ -10,7 +10,48 @@ Aplikasi CLI sederhana untuk mencatat dan mengelola kebiasaan harian (_habit_), 
 - Lina Mushlihah (NRP: 5025251063)
 
 
-## How to Run
+## How to Run (Cara menjalankan)
+
+Dengan Python 3.8 atau versi terbaru
+(Tidak perlu library tambahan)
+
+```
+python src/habitly.py
+```
+
+Data disimpan otomatis di `habits.json` pada folder tempat perintah dijalankan.
+
+## Perintah
+
+| Perintah | Fungsi |
+| -------- | ------ |
+| `add <nama>` | Tambah habit baru |
+| `list` | Lihat semua habit dan statusnya hari ini |
+| `done <nomor>` | Tandai habit selesai untuk hari ini |
+| `progress` | Lihat progres penyelesaian hari ini |
+| `delete <nomor>` | Hapus habit |
+| `help` | Tampilkan bantuan |
+| `exit` | Keluar |
+
+## Contoh
+
+```
+> add Baca buku
+Habit 1 ditambahkan: Baca buku
+> add Olahraga
+Habit 2 ditambahkan: Olahraga
+> done 1
+Habit 1 ditandai selesai: Baca buku
+> list
+1. [x] Baca buku
+2. [ ] Olahraga
+> progress
+Progres hari ini (2026-12-12): 1/2 habit selesai (50%)
+> done abc
+Silakan masukkan nomor yang valid
+> exit
+Sampai jumpa!
+```
 
 
 ## Dokumen
