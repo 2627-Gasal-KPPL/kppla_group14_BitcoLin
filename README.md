@@ -4,7 +4,7 @@ _**kppla_group14_BitcoLin**_
 
 Aplikasi CLI sederhana untuk mencatat dan mengelola kebiasaan harian (_habit_), juga memantau progres penyelesaiannya setiap hari.
 
-## Anggota
+## Member (anggota)
 
 - Chairunnisa Tsabitah (NRP: 5025251023)
 - Lina Mushlihah (NRP: 5025251063)
@@ -21,7 +21,7 @@ python src/habitly.py
 
 Data disimpan otomatis di `habits.json` pada folder tempat perintah dijalankan.
 
-## Perintah
+## Command Features
 
 | Perintah | Fungsi |
 | -------- | ------ |
@@ -33,7 +33,7 @@ Data disimpan otomatis di `habits.json` pada folder tempat perintah dijalankan.
 | `help` | Tampilkan bantuan |
 | `exit` | Keluar |
 
-## Contoh
+## User Flow (Example) 
 
 ```
 > add Baca buku
